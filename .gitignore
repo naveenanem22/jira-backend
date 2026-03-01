@@ -1,0 +1,30 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build
+target/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Dependencies
+.gradle/
+gradle/
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# Gradle
+.gradle/
+gradle/
+build/
+*.gradle.lock
